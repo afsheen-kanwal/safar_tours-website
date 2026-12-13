@@ -1,0 +1,110 @@
+[
+  {
+    "id": "hotel-hunza-eagle",
+    "name": "Eagle's Nest View Lodge",
+    "destination": "Hunza",
+    "location": "Duikar, Karimabad, Hunza Valley",
+    "pricePerNightPKR": 18500,
+    "rating": 4.9,
+    "image": "images/hotels/hotels-21965300.jpg",
+    "facilities": [
+      "Mountain View",
+      "Room Heating",
+      "Breakfast Included",
+      "Free Wi-Fi",
+      "Free Parking"
+    ]
+  },
+  {
+    "id": "hotel-hunza-attabad",
+    "name": "Attabad Lakeside Cottages",
+    "destination": "Hunza",
+    "location": "Attabad Lake Road, Gojal, Hunza",
+    "pricePerNightPKR": 15000,
+    "rating": 4.7,
+    "image": "images/hotels/hotels-de07528d.jpg",
+    "facilities": [
+      "Lake View",
+      "Room Heating",
+      "Breakfast Included",
+      "Free Parking"
+    ]
+  },
+  {
+    "id": "hotel-skardu-kachura",
+    "name": "Kachura Lakefront Retreat",
+    "destination": "Skardu",
+    "location": "Upper Kachura Road, Skardu, Baltistan",
+    "pricePerNightPKR": 22000,
+    "rating": 4.8,
+    "image": "images/hotels/hotels-d862418e.jpg",
+    "facilities": [
+      "Lake View",
+      "Central Heating",
+      "Breakfast Included",
+      "Free Wi-Fi",
+      "Free Parking"
+    ]
+  },
+  {
+    "id": "hotel-skardu-shigar",
+    "name": "Shigar Orchard Heritage Inn",
+    "destination": "Skardu",
+    "location": "Shigar Valley, Skardu District",
+    "pricePerNightPKR": 16500,
+    "rating": 4.6,
+    "image": "images/hotels/hotels-e4ae11aa.jpg",
+    "facilities": [
+      "Mountain View",
+      "Room Heating",
+      "Breakfast Included",
+      "Free Parking"
+    ]
+  },
+  {
+    "id": "hotel-swat-kalam",
+    "name": "Kalam River Pine Resort",
+    "destination": "Swat",
+    "location": "Riverbank Road, Kalam Valley, Swat",
+    "pricePerNightPKR": 14000,
+    "rating": 4.7,
+    "image": "images/hotels/hotels-ee36c0b5.avif",
+    "facilities": [
+      "River View",
+      "Room Heating",
+      "Breakfast Included",
+      "Free Wi-Fi",
+      "Free Parking"
+    ]
+  },
+  {
+    "id": "hotel-neelum-kel",
+    "name": "Arang Kel Meadow Cabins",
+    "destination": "Neelum Valley",
+    "location": "Arang Kel Ridge, Upper Neelum, AJK",
+    "pricePerNightPKR": 12500,
+    "rating": 4.8,
+    "image": "images/hotels/hotels-3ece80d4.jpg",
+    "facilities": [
+      "Mountain View",
+      "Room Heating",
+      "Breakfast Included"
+    ]
+  },
+  {
+    "id": "hotel-murree-nathia",
+    "name": "Nathia Gali Cedar Ridge Hotel",
+    "destination": "Murree",
+    "location": "Main Bazaar Road, Nathia Gali, Galiyat",
+    "pricePerNightPKR": 13500,
+    "rating": 4.6,
+    "image": "images/hotels/hotels-7779a80d.jpg",
+    "facilities": [
+      "Mountain View",
+      "Central Heating",
+      "Breakfast Included",
+      "Free Wi-Fi",
+      "Free Parking"
+    ]
+  }
+]

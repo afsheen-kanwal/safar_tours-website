@@ -1,0 +1,435 @@
+[
+  {
+    "id": "hunza-classic-7d",
+    "title": "Hunza, Attabad Lake & Khunjerab Expedition",
+    "destination": "Hunza",
+    "durationDays": 7,
+    "durationLabel": "7 Days / 6 Nights",
+    "pricePKR": 78000,
+    "departureCity": "Islamabad (Karachi flight/train friendly)",
+    "groupSize": "10–16 Guests or Private Family",
+    "bestSeason": "April – October",
+    "popularity": 98,
+    "image": "images/packages/packages-203af104.jpg",
+    "summary": "Explore Karimabad forts, Duikar sunset views, turquoise Attabad Lake, Passu Cones, and the Pak-China border at Khunjerab Pass.",
+    "highlights": [
+      "Sunrise & sunset viewpoints at Duikar (Eagle's Nest)",
+      "Boat ride on Attabad Lake and walk across Hussaini Bridge",
+      "Guided visit to historic Baltit Fort and Karimabad bazaar",
+      "Excursion to Khunjerab Pass (4,693m) in Upper Hunza"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Islamabad to Chilas via Karakoram Highway",
+        "details": "Morning departure along the KKH with scenic river stops and overnight stay in Chilas."
+      },
+      {
+        "day": 2,
+        "title": "Drive to Hunza & Duikar Sunset",
+        "details": "Pass the Nanga Parbat viewpoint and Rakaposhi base views; check into Karimabad/Duikar for sunset."
+      },
+      {
+        "day": 3,
+        "title": "Baltit Fort & Karimabad Exploration",
+        "details": "Tour Baltit Fort, stroll local apricot and gemstone shops, and relax overlooking Hunza Valley."
+      },
+      {
+        "day": 4,
+        "title": "Attabad Lake, Passu & Khunjerab Pass",
+        "details": "Enjoy boating at Attabad Lake, view Passu Cones and Hussaini Bridge, and drive up to Khunjerab Pass."
+      },
+      {
+        "day": 5,
+        "title": "Gulmit & Scenic Leisure Day",
+        "details": "Visit Gulmit village and traditional heritage spots before returning toward central Hunza."
+      },
+      {
+        "day": 6,
+        "title": "Hunza to Naran / Besham Return Leg",
+        "details": "Begin the scenic south-bound return journey along the mountains with overnight hotel stay."
+      },
+      {
+        "day": 7,
+        "title": "Arrive Back in Islamabad",
+        "details": "Complete the return drive to Islamabad for evening flights or train connections back to Karachi."
+      }
+    ],
+    "inclusions": [
+      "6 nights hotel accommodation on twin/family sharing",
+      "Daily breakfast and dinner",
+      "Dedicated tourist transport with fuel and toll taxes",
+      "Experienced tour leader and local valley guide",
+      "Basic first-aid kit and travel coordination"
+    ],
+    "exclusions": [
+      "Karachi–Islamabad flight or train tickets",
+      "Lunch meals, boating tickets, and fort entry fees",
+      "Personal shopping, laundry, or extra snacks",
+      "Expenses due to landslides, road blocks, or flight delays"
+    ]
+  },
+  {
+    "id": "skardu-deosai-8d",
+    "title": "Skardu, Deosai Plains & Kachura Adventure",
+    "destination": "Skardu",
+    "durationDays": 8,
+    "durationLabel": "8 Days / 7 Nights",
+    "pricePKR": 92000,
+    "departureCity": "Islamabad (Karachi flight/train friendly)",
+    "groupSize": "8–14 Guests or Private 4x4",
+    "bestSeason": "May – September",
+    "popularity": 95,
+    "image": "images/packages/packages-a4444378.jpg",
+    "summary": "Journey into Baltistan for Upper Kachura Lake, 4x4 Jeep safaris across Deosai National Park and Sheosar Lake, Shigar Fort, and Sarfaranga Desert.",
+    "highlights": [
+      "Full-day 4x4 Jeep expedition across Deosai Plains & Sheosar Lake",
+      "Visits to Upper Kachura Lake, Lower Kachura, and Manthoka Waterfall",
+      "Sunset at Sarfaranga Cold Desert in Shigar Valley",
+      "Cultural stop at historic Shigar Fort"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Islamabad to Chilas",
+        "details": "Scenic drive along the Indus River corridor with refreshment stops and overnight stay in Chilas."
+      },
+      {
+        "day": 2,
+        "title": "Arrive in Skardu & Lower Kachura",
+        "details": "Enter Baltistan valley, check into your Skardu hotel, and visit Lower Kachura Lake by evening."
+      },
+      {
+        "day": 3,
+        "title": "Upper Kachura Lake & Soq Valley",
+        "details": "Spend the day around Upper Kachura Lake and nearby scenic orchards."
+      },
+      {
+        "day": 4,
+        "title": "Deosai National Park & Sheosar Lake (4x4)",
+        "details": "Board 4x4 jeeps to explore the high-altitude Deosai plateau, Bara Pani, and crystal-clear Sheosar Lake."
+      },
+      {
+        "day": 5,
+        "title": "Shigar Valley & Sarfaranga Cold Desert",
+        "details": "Explore Shigar Fort and head to the sand dunes of Sarfaranga Desert for sunset views."
+      },
+      {
+        "day": 6,
+        "title": "Manthoka Waterfall & Skardu Bazaar",
+        "details": "Visit cascading Manthoka Waterfall and enjoy local Balti cuisine in town."
+      },
+      {
+        "day": 7,
+        "title": "Return Drive Toward Besham / Chilas",
+        "details": "Start the return journey along the dramatic mountain highway."
+      },
+      {
+        "day": 8,
+        "title": "Return to Islamabad",
+        "details": "Reach Islamabad by afternoon/evening for onward travel to Karachi."
+      }
+    ],
+    "inclusions": [
+      "7 nights hotel stay with breakfast and dinner",
+      "Tourist vehicle + dedicated 4x4 Jeeps for Deosai & Shigar",
+      "Experienced Baltistan local guide and tour manager",
+      "All highway tolls and fuel expenses"
+    ],
+    "exclusions": [
+      "Karachi–Islamabad airfare or rail tickets",
+      "Lunches, jeep boating charges, and entry tickets",
+      "Personal expenses and medical costs"
+    ]
+  },
+  {
+    "id": "swat-kalam-malam-4d",
+    "title": "Swat, Kalam & Malam Jabba Family Escape",
+    "destination": "Swat",
+    "durationDays": 4,
+    "durationLabel": "4 Days / 3 Nights",
+    "pricePKR": 36500,
+    "departureCity": "Islamabad (Karachi flight/train friendly)",
+    "groupSize": "12–18 Guests or Family Van",
+    "bestSeason": "March – November",
+    "popularity": 91,
+    "image": "images/packages/packages-800cd07b.jpg",
+    "summary": "A refreshing family and friends getaway via the Swat Motorway to Kalam, Ushu pine forest, Mahodand Lake, and Malam Jabba.",
+    "highlights": [
+      "4x4 Jeep ride through cedar forests to Mahodand Lake",
+      "Malam Jabba hill station and chairlift experience",
+      "Riverside relaxation in Kalam with fresh trout dining",
+      "Smooth travel along the Swat Expressway"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Islamabad to Mingora & Kalam",
+        "details": "Travel north via the Swat Motorway along the Swat River into pine-lined Kalam Valley."
+      },
+      {
+        "day": 2,
+        "title": "Mahodand Lake & Ushu Forest",
+        "details": "Take 4x4 jeeps to alpine Mahodand Lake and enjoy panoramic mountain air."
+      },
+      {
+        "day": 3,
+        "title": "Return via Fizagat & Malam Jabba",
+        "details": "Head back toward Swat and visit Malam Jabba resort for mountain views and activities."
+      },
+      {
+        "day": 4,
+        "title": "Drive Back to Islamabad",
+        "details": "Scenic morning departure back to Islamabad for evening return flights/trains."
+      }
+    ],
+    "inclusions": [
+      "3 nights hotel accommodation with daily breakfast and dinner",
+      "Comfortable coaster/van transport and Mahodand 4x4 jeeps",
+      "Tour guide and fuel/tolls included"
+    ],
+    "exclusions": [
+      "Karachi–Islamabad travel tickets",
+      "Chairlift/zipline tickets, lunches, and personal extras"
+    ]
+  },
+  {
+    "id": "neelum-arang-kel-5d",
+    "title": "Neelum Valley, Sharda & Arang Kel Retreat",
+    "destination": "Neelum Valley",
+    "durationDays": 5,
+    "durationLabel": "5 Days / 4 Nights",
+    "pricePKR": 44000,
+    "departureCity": "Islamabad (Karachi flight/train friendly)",
+    "groupSize": "8–16 Guests or Private Car",
+    "bestSeason": "April – November",
+    "popularity": 87,
+    "image": "images/packages/packages-d1fdcb42.jpg",
+    "summary": "Follow the winding Neelum River through Muzaffarabad, Keran, and Sharda up to the cable-car and meadow village of Arang Kel.",
+    "highlights": [
+      "Cable car crossing and hike to scenic Arang Kel meadow",
+      "Riverfront stays in Keran and Sharda valley",
+      "Stops at Dhani Waterfall and Kutton Jagran"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Islamabad to Keran via Muzaffarabad",
+        "details": "Drive along the Neelum River valley past waterfalls to riverside Keran."
+      },
+      {
+        "day": 2,
+        "title": "Sharda & Kel Arrival",
+        "details": "Explore Sharda valley sights and continue up toward Kel base for Arang Kel."
+      },
+      {
+        "day": 3,
+        "title": "Arang Kel Meadow Day Trip",
+        "details": "Ride the cable car and walk up to Arang Kel's lush alpine meadows surrounded by peaks."
+      },
+      {
+        "day": 4,
+        "title": "Return to Keran / Muzaffarabad",
+        "details": "Enjoy a relaxed morning by the river and drive back to lower Neelum valley."
+      },
+      {
+        "day": 5,
+        "title": "Return to Islamabad",
+        "details": "Drive back to Islamabad by late afternoon."
+      }
+    ],
+    "inclusions": [
+      "4 nights hotel/cottage stay with breakfast and dinner",
+      "Transport, fuel, and local tour guide",
+      "AJK valley coordination"
+    ],
+    "exclusions": [
+      "Karachi–Islamabad travel tickets",
+      "Arang Kel cable car fare, lunches, and personal expenses"
+    ]
+  },
+  {
+    "id": "murree-nathia-gali-3d",
+    "title": "Murree, Nathia Gali & Mushkpuri Weekend",
+    "destination": "Murree",
+    "durationDays": 3,
+    "durationLabel": "3 Days / 2 Nights",
+    "pricePKR": 24500,
+    "departureCity": "Islamabad (Karachi flight/train friendly)",
+    "groupSize": "10–20 Guests or Family SUV/Van",
+    "bestSeason": "Year-Round",
+    "popularity": 82,
+    "image": "images/packages/packages-7474aed7.jpg",
+    "summary": "A brisk, comfortable hill-station escape featuring pine trails in Nathia Gali, Mushkpuri Top hike, and Mall Road evenings.",
+    "highlights": [
+      "Guided walk along Ayubia–Dunga Gali pipeline trail",
+      "Mushkpuri Top forest trek (2,800m)",
+      "Evening stroll in Nathia Gali and Murree"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Islamabad to Nathia Gali & Murree",
+        "details": "Head up into the Galiyat pine forests, check in, and enjoy a relaxed evening walk."
+      },
+      {
+        "day": 2,
+        "title": "Mushkpuri Top & Pipeline Track",
+        "details": "Morning forest hike to Mushkpuri Top followed by a scenic afternoon in Ayubia/Nathia Gali."
+      },
+      {
+        "day": 3,
+        "title": "Murree Viewpoints & Return to Islamabad",
+        "details": "Enjoy morning mountain air and return comfortably to Islamabad."
+      }
+    ],
+    "inclusions": [
+      "2 nights hotel stay with daily breakfast and dinner",
+      "Round-trip transport from Islamabad and tour coordinator"
+    ],
+    "exclusions": [
+      "Karachi–Islamabad tickets",
+      "Chairlift/cable car tickets, lunches, and personal shopping"
+    ]
+  },
+  {
+    "id": "hunza-honeymoon-6d",
+    "title": "Hunza Valley Romantic Honeymoon Retreat",
+    "destination": "Hunza",
+    "durationDays": 6,
+    "durationLabel": "6 Days / 5 Nights",
+    "pricePKR": 115000,
+    "departureCity": "Islamabad (Private Couple Car)",
+    "groupSize": "Private Couple (2 Guests)",
+    "bestSeason": "April – October",
+    "popularity": 90,
+    "image": "images/packages/packages-c6b18888.webp",
+    "summary": "Designed for newlyweds with a private car, deluxe view rooms in Hunza and Attabad Lake, and unhurried sightseeing.",
+    "highlights": [
+      "Private vehicle throughout with flexible photo stops",
+      "Deluxe mountain-view and lake-view rooms",
+      "Boat cruise on Attabad Lake and Altit/Baltit Fort visit"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Islamabad to Chilas Private Transfer",
+        "details": "Comfortable private drive along the Karakoram Highway with scenic stops."
+      },
+      {
+        "day": 2,
+        "title": "Arrive Hunza & Deluxe Check-In",
+        "details": "Settle into your scenic Hunza room and enjoy peaceful valley views."
+      },
+      {
+        "day": 3,
+        "title": "Altit Fort, Baltit Fort & Duikar Sunset",
+        "details": "Explore Hunza's heritage forts and watch sunset over Rakaposhi."
+      },
+      {
+        "day": 4,
+        "title": "Attabad Lake & Passu Valley",
+        "details": "Private boat ride on Attabad Lake and scenic drive to Passu."
+      },
+      {
+        "day": 5,
+        "title": "Return South Toward Naran / Besham",
+        "details": "Begin the comfortable return drive with overnight stay."
+      },
+      {
+        "day": 6,
+        "title": "Return to Islamabad",
+        "details": "Arrive in Islamabad for evening flight or train back to Karachi."
+      }
+    ],
+    "inclusions": [
+      "5 nights deluxe couple room stays with breakfast and dinner",
+      "Private car with fuel, tolls, and courteous driver",
+      "Attabad Lake private boat ride included"
+    ],
+    "exclusions": [
+      "Karachi–Islamabad flights/trains",
+      "Lunches, fort tickets, and personal expenses"
+    ]
+  },
+  {
+    "id": "skardu-hunza-grand-10d",
+    "title": "Grand Gilgit-Baltistan: Skardu & Hunza Combo",
+    "destination": "Skardu",
+    "durationDays": 10,
+    "durationLabel": "10 Days / 9 Nights",
+    "pricePKR": 118000,
+    "departureCity": "Islamabad (Karachi flight/train friendly)",
+    "groupSize": "10–14 Guests",
+    "bestSeason": "June – September",
+    "popularity": 94,
+    "image": "images/packages/packages-1546ec91.jpg",
+    "summary": "Our flagship 10-day circuit linking Skardu, Deosai Plains, Gilgit, Attabad Lake, and Hunza Valley in one unforgettable trip.",
+    "highlights": [
+      "Covers both Skardu/Deosai and Hunza/Attabad in a single circuit",
+      "Upper Kachura Lake, Shigar, Baltit Fort, and Passu Cones",
+      "Led by seasoned northern expedition coordinators"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Islamabad to Chilas",
+        "details": "Start the grand northern circuit along the Karakoram Highway."
+      },
+      {
+        "day": 2,
+        "title": "Drive to Skardu",
+        "details": "Arrive in Skardu and visit Lower Kachura Lake."
+      },
+      {
+        "day": 3,
+        "title": "Upper Kachura & Shigar Valley",
+        "details": "Explore Kachura lakefront and Shigar historical sights."
+      },
+      {
+        "day": 4,
+        "title": "Deosai Plains & Sheosar Lake",
+        "details": "Full-day 4x4 jeep adventure across Deosai National Park."
+      },
+      {
+        "day": 5,
+        "title": "Skardu to Gilgit",
+        "details": "Scenic drive along the Indus and Gilgit rivers into Gilgit city."
+      },
+      {
+        "day": 6,
+        "title": "Gilgit to Hunza Valley",
+        "details": "Head into Hunza and visit Baltit Fort and Karimabad."
+      },
+      {
+        "day": 7,
+        "title": "Attabad Lake & Upper Hunza",
+        "details": "Boat on Attabad Lake and view Passu Cones and Hussaini Bridge."
+      },
+      {
+        "day": 8,
+        "title": "Duikar Sunrise & Hunza Leisure",
+        "details": "Enjoy early morning mountain views and relaxed valley time."
+      },
+      {
+        "day": 9,
+        "title": "Hunza to Besham / Chilas",
+        "details": "Begin the southward return leg along the KKH."
+      },
+      {
+        "day": 10,
+        "title": "Arrive Back in Islamabad",
+        "details": "Conclude the 10-day expedition in Islamabad for onward travel to Karachi."
+      }
+    ],
+    "inclusions": [
+      "9 nights hotel stay with daily breakfast and dinner",
+      "Dedicated tour transport + Deosai 4x4 jeeps",
+      "Tour leader, local guides, fuel, and tolls"
+    ],
+    "exclusions": [
+      "Karachi–Islamabad travel tickets",
+      "Lunches, entry/boating fees, and personal expenses"
+    ]
+  }
+]

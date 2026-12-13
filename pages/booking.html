@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Your Tour | Safar Tours</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js"></script>
+</head>
+<body>
+  <header id="navbar-placeholder"></header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="badge bg-light text-dark mb-2">Instant Reservation Request</span>
+        <h1 class="h2 fw-bold mb-2">Book Your Northern Pakistan Tour</h1>
+        <p class="mb-0 opacity-90">Submit your booking request and manage your saved reservations in My Bookings.</p>
+      </div>
+    </section>
+
+    <section class="container py-5">
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <div class="surface-card p-4 p-lg-5">
+            <h2 class="h4 fw-bold mb-3">Traveler & Trip Details</h2>
+            <form id="tourBookingForm" novalidate>
+              <div class="mb-3">
+                <label for="bookingName" class="form-label fw-semibold">Full Name *</label>
+                <input type="text" id="bookingName" class="form-control" placeholder="e.g., Zainab Raza" required>
+              </div>
+
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label for="bookingPhone" class="form-label fw-semibold">Phone / WhatsApp *</label>
+                  <input type="tel" id="bookingPhone" class="form-control" placeholder="03001234567" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="bookingEmail" class="form-label fw-semibold">Email Address *</label>
+                  <input type="email" id="bookingEmail" class="form-control" placeholder="you@example.com" required>
+                </div>
+              </div>
+
+              <div class="row g-3 mb-3">
+                <div class="col-md-6">
+                  <label for="bookingDate" class="form-label fw-semibold">Preferred Travel Date *</label>
+                  <input type="date" id="bookingDate" class="form-control" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="bookingPersons" class="form-label fw-semibold">Number of Persons *</label>
+                  <input type="number" id="bookingPersons" class="form-control" min="1" max="30" value="2" required>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <label for="bookingPackage" class="form-label fw-semibold">Select Tour Package *</label>
+                <select id="bookingPackage" class="form-select" required>
+                  <option value="">-- Choose a Package --</option>
+                </select>
+              </div>
+
+              <div class="mb-4">
+                <label for="bookingNotes" class="form-label fw-semibold">Special Notes (Optional)</label>
+                <textarea id="bookingNotes" class="form-control" rows="3" placeholder="e.g., Couple room preference, elderly parents, flight timing..."></textarea>
+              </div>
+
+              <div id="bookingFormFeedback" class="mb-3"></div>
+
+              <button type="submit" class="btn btn-brand w-100 py-2 fs-6">
+                <i class="bi bi-check2-circle me-1"></i> Submit Booking Request
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2 class="h4 fw-bold mb-0"><i class="bi bi-briefcase text-brand-blue me-2"></i>My Bookings</h2>
+            <span class="badge bg-sky-soft">Saved Locally</span>
+          </div>
+          <p class="small text-muted-custom mb-3">View or cancel your submitted booking requests below.</p>
+          <div id="myBookingsContainer"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="bookingDetailModal" tabindex="-1" aria-labelledby="bookingDetailModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title h5 fw-bold" id="bookingDetailModalLabel">Booking Request Summary</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="bookingDetailModalBody"></div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/data-loader.js"></script>
+  <script src="../js/booking.js"></script>
+</body>
+</html>
